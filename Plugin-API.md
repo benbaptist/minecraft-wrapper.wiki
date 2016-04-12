@@ -108,8 +108,8 @@ Player objects contains methods and data of a currently logged-in player. This o
 - actionMessage(message='')  
 Not tested for 1.9 strict json. servers/clients after 1.7.4 should use player.message (which uses a /tellraw back-end).
 
-- connect(ip, address)  
-Upon calling, the player object will become defunct and the client will be transferred to another server (provided it has offline-mode turned on).
+- connect(ip, port)  
+Upon calling, the player object will become defunct and the client will be transferred to another server (provided it has offline-mode turned on).  Ip will normally be localhost/127.0.0.1 and not accessible to anyone outside your network firewall.
 
 - getDimension()  
 Returns the player’s current dimension.  
