@@ -18,8 +18,8 @@ Snapshots, especially post 1.8.9, are too unstable to support. Wrapper will acce
 
 1.8 - [Protocol(s) [6 - ]47 , page ID 7368](http://wiki.vg/index.php?title=Protocol&oldid=7368)
 
-1.9 - [Protocol 107], page ID 7617](http://wiki.vg/index.php?title=Protocol&oldid=7617)
+1.9 - [Protocol 107, page ID 7617](http://wiki.vg/index.php?title=Protocol&oldid=7617)
 
-1.9.2 - [Protocols 109/109], page ID 7817](http://wiki.vg/index.php?title=Protocol&oldid=7817)
+1.9.2 - [Protocols 109/109, page ID 7817](http://wiki.vg/index.php?title=Protocol&oldid=7817)
 
 1.9.4 - [presently undocumented protocol 110; I believe 109 mostly works]
