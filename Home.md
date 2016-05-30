@@ -3,7 +3,7 @@
 
 ------------------------------------------------
 
-Want to write Wrapper plugins? Check our [Plugin API](https://github.com/benbaptist/minecraft-wrapper/wiki/Plugin-API)  First.  Example plugins can be found [HERE](https://github.com/benbaptist/minecraft-wrapper/tree/master/example-plugins).
+Want to write Wrapper plugins? Check our [Plugin API](https://github.com/benbaptist/minecraft-wrapper/wiki/Plugin-API) first.  Example plugins can be found [HERE](https://github.com/benbaptist/minecraft-wrapper/tree/master/example-plugins).
 
 Want to contribute code to wrapper? see the [Contributor Guidelines](https://github.com/benbaptist/minecraft-wrapper/wiki/Contributors-Guidelines)
 
