@@ -170,44 +170,44 @@ This class is a wrapping for the server backup system that is controlled by the 
 
 ***
 ```
-    def verify_tar_installed(self):
+    def verifyTarInstalled(self):
         """
         checks for tar on users system.
         :return: True if installed, False if not (along with error logs and console messages).
         """
 
-    def perform_backup(self):
+    def performBackup(self):
         """
         Perform an immediate backup
         :return: check console for messages (or wrapper backup Events)
         """
 
-    def prune_backups(self):
+    def pruneBackups(self):
         """
         prune backups according to wrapper properties settings.
         :return: Output to console and logs
         """
 
-    def disable_backups(self):
+    def disableBackups(self):
         """
         Allow plugin to temporarily shut off backups (only during this wrapper session).
         :return: None
         """
 
-    def enable_backups(self):
+    def enableBackups(self):
         """
         Allow plugin to re-enable disabled backups or enable backups during this wrapper session.
         :return: True.  returns False if tar is not installed
         """
 
-    def adjust_backup_interval(self, desired_interval):
+    def adjustBackupInterval(self, desired_interval):
         """
         Adjust the backup interval for automatic backups.
         :param desired_interval: interval in seconds for regular backups
         :return:
         """
 
-    def adjust_backups_kept(self, desired_number):
+    def adjustBackupsKept(self, desired_number):
         """
         Adjust the number of backups kept.
         :param desired_number: number of desired backups
