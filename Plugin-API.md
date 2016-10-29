@@ -161,3 +161,56 @@ If fly is True, sets client to fly mode.
 Sets the player’s resource pack to a different URL. If the user hasn’t already allowed resource packs, the user will be prompted to change to the specified resource pack. Probably broken right now.
 
 - setVisualXP(progress, level, total)  
+
+
+###class api.backups(wrapper) ###
+***
+
+This class is a wrapping for the server backup system that is controlled by the wrapper properties "Backups" section. These methods are located at `self.api.backups`.
+
+***
+```
+    def verify_tar_installed(self):
+        """
+        checks for tar on users system.
+        :return: True if installed, False if not (along with error logs and console messages).
+        """
+
+    def perform_backup(self):
+        """
+        Perform an immediate backup
+        :return: check console for messages (or wrapper backup Events)
+        """
+
+    def prune_backups(self):
+        """
+        prune backups according to wrapper properties settings.
+        :return: Output to console and logs
+        """
+
+    def disable_backups(self):
+        """
+        Allow plugin to temporarily shut off backups (only during this wrapper session).
+        :return: None
+        """
+
+    def enable_backups(self):
+        """
+        Allow plugin to re-enable disabled backups or enable backups during this wrapper session.
+        :return: True.  returns False if tar is not installed
+        """
+
+    def adjust_backup_interval(self, desired_interval):
+        """
+        Adjust the backup interval for automatic backups.
+        :param desired_interval: interval in seconds for regular backups
+        :return:
+        """
+
+    def adjust_backups_kept(self, desired_number):
+        """
+        Adjust the number of backups kept.
+        :param desired_number: number of desired backups
+        :return:
+        """
+```
