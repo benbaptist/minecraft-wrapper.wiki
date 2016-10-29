@@ -1,4 +1,15 @@
-#Wrapper.py Plugin API Reference#
+# Wrapper.py Plugin API Reference #
+***
+__The API is divided into these sections:<br><br>__
+
+| API Section | Description |
+| ------ | ----------- |
+| class api.API | Basic plugin functionality, such as handling events, registering commands, and more. |
+| class api.Minecraft | Functions related to in-game features directly. |
+| class api.Player | Methods and data of a currently logged-in player. |
+| class api.Backups | Access to Wrapper's backup system. |
+
+
 ***
 ###class api.API(wrapper, name='', id=None) ###
 The API class contains methods for basic plugin functionality, such as handling events, registering commands, and more.
@@ -163,7 +174,7 @@ Sets the player’s resource pack to a different URL. If the user hasn’t alrea
 - setVisualXP(progress, level, total)  
 
 
-###class api.backups(wrapper) ###
+###class api.Backups(wrapper) ###
 ***
 
 This class is a wrapping for the server backup system that is controlled by the wrapper properties "Backups" section. These methods are located at `self.api.backups`.
