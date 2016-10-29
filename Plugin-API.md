@@ -4,10 +4,10 @@ __The API is divided into these sections:<br><br>__
 
 | API Section | Description |
 | ------ | ----------- |
-| class api.API | Basic plugin functionality, such as handling events, registering commands, and more. |
-| class api.Minecraft | Functions related to in-game features directly. |
-| class api.Player | Methods and data of a currently logged-in player. |
-| class api.Backups | Access to Wrapper's backup system. |
+| api.API | Basic plugin functionality, such as handling events, registering commands, and more. |
+| api.Minecraft | Functions related to in-game features directly. |
+| api.Player | Methods and data of a currently logged-in player. |
+| api.Backups | Access to Wrapper's backup system. |
 
 
 ***
