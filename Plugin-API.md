@@ -106,6 +106,23 @@ Summons an entity at the specified coordinates with the specified data tag.
 - teleportAllEntities(entity, x, y, z)  
 Teleports all of the specific entity type to the specified coordinates… Can also be done with console().
 
+
+from api.world - build 121: (not tested, may be api.minecraft.world)
+```
+def getEntityByEID(self, eid)
+    """part of original wrapper."""
+def countActiveEntities(self):
+    """ return a count of all entities. """
+def getEntityInfo(self, eid):
+    """ get dictionary of info on the specified EID.  Returns None if fails """
+def countEntitiesInPlayer(self, playername):
+    """returns a list of entity info dictionaries for the specified players client. """
+def existsEntityByEID(self, eid):
+    """ A way to test whether the specified eid is valid """
+def killEntityByEID(self, eid, dropitems=False, finishstateof_domobloot=True, count=1):
+    """ takes the entity by eid and kills the first entity of that type around those coordinates """
+```
+
 ***
 
 ###class api.Player(username, wrapper) ###
