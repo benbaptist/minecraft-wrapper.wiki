@@ -9,7 +9,9 @@ versions ___below___ 1.7 are part of the pre-Netty rewrite, use a different numb
 
 Versions 1.7.2 - although not supported by proxy mode, this could change in the near future and proxy code should check and parse these versions.
 
-Snapshots, especially post 1.8.9, are too unstable to support. Wrapper will accept logins with versions 6-47 as "1.8".  1.9 snapshots were too erratic to allow this, indeed, even within 1.9.x, various .x subversions are not compatible in key areas.
+1.8 Snapshots, especially post 1.8.9, are too unstable to support. Wrapper will accept logins with versions 6-47 as "1.8". 
+
+1.9 snapshots were too erratic to allow this, indeed, even within 1.9.x, various .x subversions are not compatible in key areas.
 
 ----------------------------------------------
 1.7.2 - 1.7.5 - [Protocol 4, page ID 5486](http://wiki.vg/index.php?title=Protocol&oldid=5486)
