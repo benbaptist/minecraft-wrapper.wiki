@@ -22,4 +22,6 @@ Snapshots, especially post 1.8.9, are too unstable to support. Wrapper will acce
 
 1.9.2 - [Protocols 109/109, page ID 7817](http://wiki.vg/index.php?title=Protocol&oldid=7817)
 
-1.9.4 - [presently undocumented protocol 110; I believe 109 mostly works]
+1.9.4 - 1.10.x - [Protocol through 110 - 210](http://wiki.vg/index.php?title=Pre-release_protocol&oldid=7965) - This is the "current protocol, so no correct oldid exists (I used 7965 for the link).
+
+1.11pre1 - protocol 314 (appears compatible with previous versions thus far for wrapper.)
