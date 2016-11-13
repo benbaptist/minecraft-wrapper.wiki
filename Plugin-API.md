@@ -65,7 +65,7 @@ Run a command in the Minecraft server’s console. The best way to do most thing
 Return an NBT object of the world’s level.dat.
 
 - getPlayer(username='')  
-Returns the player object of the specified logged-in player. Will raise an exception if the player is not logged in.
+Returns the player object of the specified logged-in player. Older wrappers Will raise an exception if the player is not logged in.  THIS NOW RETURNS "None" type if he player cannot be found.
 
 - getPlayers()  
 Returns a list of the currently connected players.
