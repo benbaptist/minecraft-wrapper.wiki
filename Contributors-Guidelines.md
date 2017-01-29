@@ -8,7 +8,6 @@ To prevent conflicts, issues, and other annoyances, This page discusses practice
 Normally, we make all pull requests to the development branch. Don't make any patches to the stable master branch unless it is a serious bug fix. If there is enough interest, we may open another branch or two for "experimental" versions.
 
 __For the master branch__:
-the
 Only bug fixes are going into the master branch.  If the same code is bugged in the development branch, create a separate PR for it in accordance with the development branch guidelines.  Only submit the specific files you are changing when using `git add`; i.e - 
 ```
 git add src/api/player.py
@@ -23,12 +22,42 @@ Make your desired changes and ___don't run the build script___.
 
 The idea is that we don't want everyone pushing their own builds - it'll get confusing pretty quickly once we have multiple people working simultaneously and pushing code. This is to prevent creating duplicate build numbers and limit inconsistency between everyone's versions.
 
+
+Contribution Guidelines
+-----------------------
+
+Here are our basic guidelines:
+
+1. When you start coding, try to submit one pull request early (e.g. somewhere
+   between 50-100 lines), so that we can catch any early problems that we never
+   thought about.  Mark this commit as "first fraft .." in the commit message.
+
+2. After that first commit, feel free to submit pull requests as often or as
+   infrequently as you like.
+
+3. When you are done with your "first draft" of the code, let us know in the
+   commit message using something like "final commit".  We'll review your work 
+   at that time.
+
+4. If your code is less than 120 lines, go ahead and mark it as a "final commit"
+   in the first commit message.
+
 ### Other guidelines... ###
 
- - PEP-8 code please!  The only exception is the plugin API where mixedCase is the historic norm.
+5. PEP-8 code please!  The only exception are the plugsin and the plugin API where 
+   mixedCase is the historic norm. Using a checker tool of some kind (or an IDE) 
+   that will highlight PEP-8 problems is recommended. One area that needs 
+   improvement was using lines > 79 characters in length.  We got sloppy on 
+   this because my PyCharm's default was 120. Any new code should aim for 
+   lines < 80.  We are not going to set it as a hard-coded limit, but more 
+   of a guideline (presuming it is reasonably close, i.e, 100 characters is
+   _not_ reasonably close).  This will also only apply to changed lines until
+   such time that the code becomes more reasonably compliant. 
 
- - Make sure your code will run on both Python 2.7 and 3.5 (and above) as a minimum.
+5. Make sure your code will run on both Python 2.7 and 3.5 (and above) as
+   a minimum.
 
- - Ensure you 'git pull' regularly and especially _right before_ you start creating new code.
+6. Ensure you 'git pull' regularly and especially _right before_ you start
+   creating new code.
 
- - Avoid holding onto code fixes for a long time.
+7. Avoid holding onto code fixes for a long time.
