@@ -1,5 +1,3 @@
-(Note: this page is a draft.)
-
 ### Scope ###
 To prevent conflicts, issues, and other annoyances, This page discusses practices and guidelines for new commits (both pull requests and official contributors).  Feel free to provide feedback.
 
@@ -64,3 +62,8 @@ Here are our basic guidelines:
    creating new code.
 
 7. Avoid holding onto code fixes for a long time.
+
+8. If you make changes to the public API doc strings, please test your changes
+   to make sure they are valid ReStructuredText with no errors and look nice: 
+   http://rst.ninjs.org/
+
