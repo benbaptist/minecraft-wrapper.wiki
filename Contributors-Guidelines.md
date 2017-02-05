@@ -31,7 +31,7 @@ Here are our basic guidelines:
    about to be caught early, the primary purpose is to serve as "notice of intent"
    that you will be working in a certain portion of code.  This allows for better
    coordination of efforts and maybe we can avert working on the same areas of code
-   at once!  Mark this commit as "first fraft .." in the commit message.
+   at once!  Mark this commit as "first draft .." in the commit message.
 
 2. After that first commit, feel free to submit pull requests as often or as
    infrequently as you like.
