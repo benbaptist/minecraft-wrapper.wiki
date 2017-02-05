@@ -45,14 +45,16 @@ Here are our basic guidelines:
 
 ### Other guidelines... ###
 
-5. PEP-8 code please!  The only exception are the plugsin and the plugin API where 
+5. PEP-8 code please!  The only exception are plugins and the plugin API where 
    mixedCase is the historic norm. Using a checker tool of some kind (or an IDE) 
    that will highlight PEP-8 problems is recommended. One area that needs 
    improvement was using lines > 79 characters in length.  We got sloppy on 
    this because my PyCharm's default was 120. Any new code should aim for 
    lines < 80.  We are not going to set it as a hard-coded limit, but more 
    of a guideline (presuming it is reasonably close, i.e, 100 characters is
-   _not_ reasonably close).  This will also only apply to changed lines until
+   _not_ reasonably close), or where where a shortened line will break
+   something (like the documentation creator needs function definitions on
+   one line).  This will also only apply to changed lines until
    such time that the code becomes more reasonably compliant. 
 
 5. Make sure your code will run on both Python 2.7 and 3.5 (and above) as
@@ -61,7 +63,8 @@ Here are our basic guidelines:
 6. Ensure you 'git pull' regularly and especially _right before_ you start
    creating new code.
 
-7. Avoid holding onto code fixes for a long time.
+7. Avoid holding onto code fixes for a really long time.  If you experience 
+   delays, please keep us in the loop.
 
 8. If you make changes to the public API doc strings, please test your changes
    to make sure they are valid ReStructuredText with no errors and look nice: 
