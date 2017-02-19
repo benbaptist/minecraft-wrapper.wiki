@@ -28,5 +28,7 @@ Versions 1.7.2 - although not supported by proxy mode, this could change in the 
 
 1.11-pre1 - [protocol 314](http://wiki.vg/index.php?title=Pre-release_protocol&oldid=8249)
 
-1.11 - [protocol 315](http://wiki.vg/Protocol)
+1.11 - [protocol 315](http://wiki.vg/index.php?title=Protocol&oldid=8405)
+
+1.11.2 - [Current Protocol](http://wiki.vg/Protocol)
 
