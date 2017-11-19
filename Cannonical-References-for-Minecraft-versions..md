@@ -34,5 +34,6 @@ Versions 1.7.2 - although not supported by proxy mode, this could change in the 
 
 1.12 - [protocol 335](http://wiki.vg/index.php?title=Protocol&oldid=13223)
 
-1.12.1 - [Current Protocol(336-338)](http://wiki.vg/Protocol)
+1.12.1 - [Current Protocol(336-338) (somewhat buggy and unsupported)](http://wiki.vg/index.php?title=Protocol&oldid=13339)
 
+1.12.2 - [Current Protocol(340)](http://wiki.vg/Protocol)
