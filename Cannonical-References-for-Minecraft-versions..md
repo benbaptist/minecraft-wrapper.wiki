@@ -1,4 +1,4 @@
-###This is a list of every version number, with applicable pages, if still available:###
+### This is a list of every version number, with applicable pages, if still available:
 http://wiki.vg/Protocol_version_numbers
 
 ---------------------------------------------
