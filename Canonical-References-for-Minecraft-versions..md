@@ -3,7 +3,7 @@ http://wiki.vg/Protocol_version_numbers
 
 ---------------------------------------------
 
-#### For Wrapper's interface, the following protocol numbers and web pages are our cannon.
+#### For Wrapper's interface, the following protocol numbers and web pages are our canon.
 ----------------------------------------------
 versions ___below___ 1.7 are part of the pre-Netty rewrite, use a different numbering scheme, and are not presently supported by proxy mode.
 
