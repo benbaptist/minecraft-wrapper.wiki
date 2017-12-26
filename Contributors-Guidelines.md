@@ -76,7 +76,7 @@ files cannot be edited directly.  They are built when a new build is created
 using the -d (build documentation) flag:
 `python ./build/build_script.py . dev -d`
 
-The documentation for events comes from within wrapper source code from two areas:
+The documentation for Wrapper.py comes from within wrapper source code from two areas:
 1) events are built from docstrings located right after the event code like this:
     ``` python
     self.wrapper.events.callevent("player.message", {
