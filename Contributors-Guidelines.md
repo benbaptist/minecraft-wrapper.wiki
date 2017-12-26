@@ -70,3 +70,67 @@ Here are our basic guidelines:
    to make sure they are valid ReStructuredText with no errors and look nice: 
    http://rst.ninjs.org/
 
+### About the documentation... ###
+If you find problems with the Wrapper documentation files, be aware that these
+files cannot be edited directly.  They are built when a new build is created
+using the -d (build documentation) flag:
+`python ./build/build_script.py . dev -d`
+
+The documentation for events comes from within wrapper source code from two areas:
+1) events are built from docstrings located right after the event code like this:
+    ``` python
+    self.wrapper.events.callevent("player.message", {
+        "player": self.getplayer(name),
+        "message": message,
+        "original": original
+    })
+    """ eventdoc
+        <group> core/mcserver.py <group>
+
+        <description> Player chat scrubbed from the console.
+        <description>
+
+        <abortable> 
+        <abortable>
+
+        <comments>
+        This event is triggered by console chat which has already been sent.
+        <comments>
+
+        <payload>
+        "player": playerobject
+        "message": <str> type - what the player said in chat. ('hello everyone')
+        "original": The original line of text from the console ('<mcplayer> hello everyone`)
+        <payload>
+
+    """
+    ```
+2) API and function/method documentation is created from the method docstrings found in all the modules located in the `wrapper/api` folder of the source code. All data in the docstring must be valid *rst, such as this example from `wrapper/api/player.py`:
+    ```python
+    def sendCommand(self, command, args):
+        """
+        Sends a command to the wrapper interface as the player instance.
+        This would find a nice application with a '\sudo' plugin command.
+    
+        :sample usage:
+    
+            .. code:: python
+    
+                player=getPlayer("username")
+                player.sendCommand("perms", ("users", "SurestTexas00", "info"))
+    
+            ..
+    
+        :Args:
+            :command: The wrapper (or plugin) command to execute; no
+             slash prefix
+            :args: list of arguments (I think it is a list, not a
+             tuple or dict!)
+    
+        :returns: Nothing; passes command through commands.py function
+         'playercommand()'
+    
+        """
+        pay = {"player": self, "command": command, "args": args}
+        self.wrapper.api.callEvent("player.runCommand", pay)
+    ```
