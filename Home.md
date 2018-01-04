@@ -6,6 +6,6 @@ Want to write Wrapper plugins? Check out our [Plugin API](/benbaptist/minecraft-
 
 Want to contribute code to wrapper? see the [Contributor Guidelines](https://github.com/benbaptist/minecraft-wrapper/wiki/Contributors-Guidelines)
 
-The minecraft versions we support in Proxy mode are found [HERE](https://github.com/benbaptist/minecraft-wrapper/wiki/Cannonical-References-for-Minecraft-versions.).
+The minecraft versions we support in Proxy mode are found [HERE](https://github.com/benbaptist/minecraft-wrapper/wiki/Canonical-References-for-Minecraft-versions.).
 
 
