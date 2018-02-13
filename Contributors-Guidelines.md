@@ -46,27 +46,30 @@ Here are our basic guidelines:
 ### Other guidelines... ###
 
 5. PEP-8 code please!  The only exception are plugins and the plugin API where 
-   mixedCase is the historic norm. Using a checker tool of some kind (or an IDE) 
-   that will highlight PEP-8 problems is recommended. One area that needs 
-   improvement was using lines > 79 characters in length.  We got sloppy on 
-   this because my PyCharm's default was 120. Any new code should aim for 
-   lines < 80.  We are not going to set it as a hard-coded limit, but more 
-   of a guideline (presuming it is reasonably close, i.e, 100 characters is
-   _not_ reasonably close), or where where a shortened line will break
-   something (like the documentation creator needs function definitions on
-   one line).  This will also only apply to changed lines until
-   such time that the code becomes more reasonably compliant. 
+   mixedCase is the historic norm. Using a checker tool of some kind (or an IDE)
+   that will highlight PEP-8 problems is recommended. 
+ 
+6. __Line numbers__: 
+   One area that needs improvement is using lines > 79 characters in length. 
+   Any new code should aim for lines < 80.  We are not going to set it as a 
+   hard-coded limit, but more of a guideline (presuming it is reasonably 
+   close, i.e, 100 characters is _not_ reasonably close), or where where a 
+   shortened line will break something (like the documentation creator needs 
+   function definitions on one line).  This will also only apply to changed 
+   lines until such time that the code becomes more reasonably compliant.  If
+   the code requires a long line, please flag it with a `  # noqa` comment
+   to disable inspection by the [pycodestyle.py](http://pep8.readthedocs.io/en/latest/intro.html#configuration) tool:
 
-5. Make sure your code will run on both Python 2.7 and 3.5 (and above) as
+6. Make sure your code will run on both Python 2.7 and 3.5 (and above) as
    a minimum.
 
-6. Ensure you 'git pull' regularly and especially _right before_ you start
+7. Ensure you 'git pull' regularly and especially _right before_ you start
    creating new code.
 
-7. Avoid holding onto code fixes for a really long time.  If you experience 
+8. Avoid holding onto code fixes for a really long time.  If you experience 
    delays, please keep us in the loop.
 
-8. If you make changes to the public API doc strings, please test your changes
+9. If you make changes to the public API doc strings, please test your changes
    to make sure they are valid ReStructuredText with no errors and look nice: 
    http://rst.ninjs.org/
 
@@ -103,7 +106,9 @@ The documentation for Wrapper.py comes from within wrapper source code from two 
         "original": The original line of text from the console ('<mcplayer> hello everyone`)
         <payload>
 
-    """
+    """  # noqa
+    # That `noqa` above flags the pycodestyle.py tool to ignore this string's
+    #  long line(s) > 79 character.
     ```
 2) API and function/method documentation is created from the method docstrings found in all the modules located in the `wrapper/api` folder of the source code. All data in the docstring must be valid *rst, such as this example from `wrapper/api/player.py`:
     ```python
